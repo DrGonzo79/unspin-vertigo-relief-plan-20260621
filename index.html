@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unspin — Sensor-guided vertigo relief</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <nav><strong>Unspin</strong><a href="docs/PRD.md">PRD</a><a href="docs/OFFICE_HOURS.md">Office Hours</a><a href="research/notes.md">Research</a></nav>
+  <section class="hero-grid">
+    <div>
+      <p class="eyebrow">Idea of the Day build plan · June 21, 2026</p>
+      <h1>Stop guessing your Epley angles while the room is spinning.</h1>
+      <p class="lede">Unspin is a safety-first mobile coach that screens red flags, identifies the likely BPPV maneuver path, and uses phone sensors to guide each head position with real-time alignment feedback.</p>
+      <div class="cta-row"><a class="button" href="#demo">View prototype</a><a class="button secondary" href="docs/CEO_REVIEW.md">Read CEO review</a></div>
+    </div>
+    <div class="phone-card" aria-label="mobile mockup">
+      <div class="phone-top">Live Maneuver Coach</div>
+      <div class="orbit"><span></span><b>45°</b></div>
+      <div class="signal good">Aligned · hold 28s</div>
+      <div class="steps"><p>1. Turn head right 45°</p><p>2. Recline with support</p><p>3. Rotate left 90°</p><p>4. Roll and sit up slowly</p></div>
+    </div>
+  </section>
+</header>
+<main>
+<section class="metrics">
+  <article><span>368K</span><p>monthly “vertigo cure” searches</p></article>
+  <article><span>9/10</span><p>opportunity and severe-pain problem score</p></article>
+  <article><span>+$516%</span><p>growth on vestibular migraine treatment keyword module</p></article>
+  <article><span>$4.99</span><p>paid attack-session wedge</p></article>
+</section>
+<section class="split" id="demo">
+  <div>
+    <h2>Workflow</h2>
+    <ol class="workflow">
+      <li><strong>Safety triage.</strong> Rule out red flags before any self-guidance.</li>
+      <li><strong>Likely pattern.</strong> Intake checks side/canal clues without overclaiming diagnosis.</li>
+      <li><strong>Sensor calibration.</strong> User places phone on chest/head mount or caregiver verifies.</li>
+      <li><strong>Voice-guided maneuver.</strong> Green/red angle coaching through each position.</li>
+      <li><strong>Outcome check.</strong> 30-minute and 24-hour follow-up, clinician export if needed.</li>
+    </ol>
+  </div>
+  <div class="dashboard">
+    <h2>Sample operator dashboard</h2>
+    <div class="dash-grid"><div><b>72%</b><small>maneuver completion</small></div><div><b>8.4°</b><small>median angle miss</small></div><div><b>41%</b><small>24h reported improvement</small></div><div><b>12%</b><small>red-flag escalations</small></div></div>
+    <canvas id="angleChart" width="520" height="180"></canvas>
+  </div>
+</section>
+<section>
+  <h2>Offer ladder</h2>
+  <div class="cards">
+    <article><h3>Free quiz</h3><p>Red-flag checklist and likely vertigo pattern explainer.</p></article>
+    <article><h3>$4.99 session</h3><p>One sensor-guided Epley session with voice prompts and angle scoring.</p></article>
+    <article><h3>$9.99/month</h3><p>Unlimited guidance, recurrence log, rehab progression, clinician export.</p></article>
+    <article><h3>Clinic tier</h3><p>White-label home instructions, adherence dashboard, outcomes export.</p></article>
+  </div>
+</section>
+<section class="split">
+  <div><h2>ICP & JTBD</h2><p>Recurring vertigo sufferers who already try YouTube maneuvers but do not know if their angle or side is right. They want immediate confidence, not a generic article or appointment next week.</p></div>
+  <div><h2>Moat</h2><p>Clinician-reviewed protocols, device-specific calibration data, outcome benchmarks, trusted search content, and eventual ENT/PT distribution loops.</p></div>
+</section>
+<section class="warning"><strong>Medical safety:</strong> This prototype is a business/product concept, not medical advice. Real launch requires clinician validation, regulatory review, adverse-event handling, and conservative claims.</section>
+</main>
+<footer>Generated build plan · <a href="docs/ARCHITECTURE.md">Architecture</a> · <a href="docs/ROADMAP.md">Roadmap</a> · <a href="docs/RISKS.md">Risks</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
